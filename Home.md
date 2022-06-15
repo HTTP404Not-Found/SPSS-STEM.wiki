@@ -1,6 +1,7 @@
 Welcome to the SPSS-STEM wiki!  
 本指南為確保本會不會被沒落,由STEM Club第二屆會長所編寫,並此傳承.  
-如有任何錯處,請在[討論區]()留言
+如有任何錯處,請在[討論區](https://github.com/HTTP404Not-Found/SPSS-STEM/discussions)留言  
+如想編輯請聯絡負責老師
 歷屆會長:  
 |  | 會長 | 副會長 |  
 |--|--|--
