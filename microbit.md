@@ -1,9 +1,10 @@
-# 擴展板
-## ELECFREAKS Smart Home Kit 
+# 擴展板  
+## sensor :bit  
 [官方文檔](https://elecfreaks.com/learn-en/microbitKit/smart_home_kit/index.html)  
 ![e088b99f-b343-4e39-a607-145071c7d190 __CR0,0,970,600_PT0_SX970_V1___](https://user-images.githubusercontent.com/46433848/173605610-6904f3fc-1517-40f7-a3a9-29f90cfbe6af.jpg)
 
-## smarthon(SMART CITY IOT STARTER KIT FOR MICRO:BIT)  
+## smarthon  
+(SMART CITY IOT STARTER KIT FOR MICRO:BIT)   
 顯示器好脆弱..   
 [官方文檔](https://smarthon-docs-en.readthedocs.io/en/latest/smartcity/2_IOTbit.html)
 [官方教學.pdf](https://github.com/HTTP404Not-Found/SPSS-STEM/files/8900716/Handbook.Micro.Bit.IoT.Smart.City.Final.pdf)  
