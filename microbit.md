@@ -1,4 +1,3 @@
-# microbit
 ## ELECFREAKS Smart Home Kit 
 [官方文檔](https://elecfreaks.com/learn-en/microbitKit/smart_home_kit/index.html)  
 ![e088b99f-b343-4e39-a607-145071c7d190 __CR0,0,970,600_PT0_SX970_V1___](https://user-images.githubusercontent.com/46433848/173605610-6904f3fc-1517-40f7-a3a9-29f90cfbe6af.jpg)
@@ -12,14 +11,6 @@
 ## micro Servo
 [官方文檔](https://components101.com/motors/servo-motor-basics-pinout-datasheet)
 [micro:bit](https://support.microbit.org/support/solutions/articles/19000101864-using-a-servo-with-the-micro-bit)
-# cocorobo
-**ai模組,iot模組不可以同時一齊用** (可能因為兩個都是輸入模塊)   
-[CocoBlockly X 二代上傳插件](https://api.cocorobo.hk/releases/pythonuploaderv1.0.17/download/windows)  
-[模組介紹](https://cocorobo.hk/product)  
-[編程網址](https://x.cocorobo.hk/?lang=en)  
-## iot
-
-## ai
 
 # huskylens  
 [官方文檔](https://wiki.dfrobot.com/HUSKYLENS_V1.0_SKU_SEN0305_SEN0336)  
