@@ -18,10 +18,3 @@
 ![image](https://user-images.githubusercontent.com/46433848/173592005-a5b86fa3-4d6f-40e7-807b-75c5fd1b3f9d.png)  
 
 
-# 活動/比賽
-## 2019-2020JSSE  
-mind+ 開啟文件 [2019-2020JSSE_code.zip](https://github.com/HTTP404Not-Found/SPSS-STEM/files/8900341/2019-2020JSSE_code.zip)  
-
-## 21-22EdUHK Idea Contest
-[模型設計圖.zip](https://github.com/HTTP404Not-Found/SPSS-STEM/files/8900539/System.Auto-save.Untitled20220505182022.zip)  
-[模型code]()
