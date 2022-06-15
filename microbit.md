@@ -1,4 +1,7 @@
 # 擴展板  
+## DFR0548
+![DFR0548](https://user-images.githubusercontent.com/46433848/173891521-79eb9c3d-32c1-4247-b4fb-9fe15a7ffcfc.jpg)  
+[官方文檔](https://wiki.dfrobot.com/Micro_bit_Driver_Expansion_Board_SKU_DFR0548)  
 ## sensor :bit  
 [官方文檔](https://elecfreaks.com/learn-en/microbitKit/smart_home_kit/index.html)  
 ![e088b99f-b343-4e39-a607-145071c7d190 __CR0,0,970,600_PT0_SX970_V1___](https://user-images.githubusercontent.com/46433848/173605610-6904f3fc-1517-40f7-a3a9-29f90cfbe6af.jpg)
