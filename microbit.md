@@ -24,7 +24,7 @@ MakeCode for micro:bit 是 micro:bit 官網上使用最廣泛的圖形化編程�
 ## 安裝示範  
 
 
-https://user-images.githubusercontent.com/46433848/175315615-292b1c00-491d-4591-bb48-acf0e1f76551.mp4  
+(https://user-images.githubusercontent.com/46433848/175315615-292b1c00-491d-4591-bb48-acf0e1f76551.mp4)  
 
 
 
