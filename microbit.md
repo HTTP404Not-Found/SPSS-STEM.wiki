@@ -15,25 +15,8 @@
 
 
 ## Smart Home Kit for Micro:bit(KS4028)  
-這款智能家居套件由 Keyestudio 推出，基於 Micro:bit 的開源硬件，專為那些夢想藉助技術過上更舒適生活的人們而設計。
-該智能家居系統以Micro:bit為控制板，配備1602 LCD、DHT11溫濕度傳感器、模擬氣體傳感器（MQ_2）、PIR運動傳感器、6812 RGB模塊、伺服、蒸汽傳感器、Micro:bit BT 和其他傳感器。
-在這些傳感器的幫助下，該套件可用於檢測您家中的溫度、濕度和可燃氣體的濃度以及打開和關閉門。此外，所有檢測到的信息都可以實時顯示在1602 LCD上，供您通過智能手機或iPad查看和監控。順便說一句，它支持太陽能或USB線供電。
-本教程將指導您通過在線圖形化編程平台Makecode中編寫的代碼來製作和控制智能家居套件。在這個過程中，你不僅可以增強自己的製作能力，還可以學習編程技能。
-MakeCode for micro:bit 是 micro:bit 官網上使用最廣泛的圖形化編程環境。它基於微軟開源項目MakeCode開發的圖形化編程環境。這種圖形編程也可以轉換為文本版本，即 Python 或 JavaScript。代碼和圖形的結合使得它非常方便易學。同時可以對電子元件進行仿真或編程。
 ## 安裝示範  
-
-
 (https://user-images.githubusercontent.com/46433848/175315615-292b1c00-491d-4591-bb48-acf0e1f76551.mp4)  
-
-
-
-## 套件清單：  
-當您收到這個精美的套件時，請確認是否已交付下列所有組件。  
-![QQ图片20211105154841](https://user-images.githubusercontent.com/46433848/175312997-71c3aa4e-c905-40aa-a5b0-f1c1d4ded50e.png)  
-![QQ图片20211105154852](https://user-images.githubusercontent.com/46433848/175312986-59b939dd-1627-4c66-bf9a-cae73d52ff43.png)  
-![QQ图片20211105154853](https://user-images.githubusercontent.com/46433848/175312968-61b52c08-da8b-4d02-aeae-3ee8e68581d3.png)  
-![QQ图片20211105154904](https://user-images.githubusercontent.com/46433848/175312943-974a3d33-80e3-40d0-8de4-f059e0c39cbe.png)  
-![QQ图片2021110515495](https://user-images.githubusercontent.com/46433848/175313007-9fbf2987-f3f5-4721-bba2-a53f84fc222b.png)  
 
 # 模組
 ## micro Servo
