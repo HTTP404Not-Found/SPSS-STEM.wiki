@@ -1,20 +1,7 @@
 [MakeCode Offline App](https://github.com/HTTP404Not-Found/SPSS-STEM/releases/tag/v2)
 # 擴展板  
 ## DFR0548
-![2326d11ef033b56ba7d615eb724975e6](https://user-images.githubusercontent.com/46433848/180420256-5759f893-5d19-4fe9-aa0f-39a5f80457ba.png)  
 請使用[mindplus](https://mindplus.cc/download-en.html)進行編程  
-
-### 規格  
-
-
-<p>供電電壓：3.5~5.5V DC<br>
-數字輸出電壓：0V / 3.3V <br>   
-模擬輸出電壓：0~3.3V DC</p>  
-標準重力界面   
-Micro: bit位接口：9（P0 P1 P2 P8 P12 P13 P14 P15 P16）    
-伺服接口 x 8    
-電機接口：直流電機(DC motor) x 4 / 步進電機(Step motor) x 2   
-尺寸：63x58mm / 2.48x2.28in  
 [官方文檔](https://wiki.dfrobot.com/Micro_bit_Driver_Expansion_Board_SKU_DFR0548)  
 
 ## sensor :bit  
