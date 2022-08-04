@@ -16,7 +16,13 @@
 
 ## Smart Home Kit for Micro:bit(KS4028)  
 ## 安裝示範  
-(https://user-images.githubusercontent.com/46433848/175315615-292b1c00-491d-4591-bb48-acf0e1f76551.mp4)  
+
+
+<video width="320" height="240" autoplay muted>
+  <source src="https://user-images.githubusercontent.com/46433848/175315615-292b1c00-491d-4591-bb48-acf0e1f76551.mp4" type="video/mp4">
+  <source src="movie.ogg" type="video/ogg">
+Your browser does not support the video tag.
+</video>
 
 # 模組
 ## micro Servo
