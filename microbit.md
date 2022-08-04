@@ -15,21 +15,15 @@
 
 
 ## Smart Home Kit for Micro:bit(KS4028)  
-## 安裝示範  
-
- ![Iamge](https://tenor.com/view/everyone-discord-gif-9670656)
-
-
+[官方文檔](https://wiki.keyestudio.com/KS4027(4028)Keyestudio_Smart_Home_Kit_for_Micro:bit)
 
 # 模組
 ## micro Servo
 [官方文檔](https://components101.com/motors/servo-motor-basics-pinout-datasheet)
-[micro:bit](https://support.microbit.org/support/solutions/articles/19000101864-using-a-servo-with-the-micro-bit)
+[micro:bit文檔](https://support.microbit.org/support/solutions/articles/19000101864-using-a-servo-with-the-micro-bit)
 
 ## huskylens  
 [官方文檔](https://wiki.dfrobot.com/HUSKYLENS_V1.0_SKU_SEN0305_SEN0336)  
-![image](https://user-images.githubusercontent.com/46433848/173591895-ef17a82a-8ee3-4858-8743-f339ae945d40.png)  
-![image](https://user-images.githubusercontent.com/46433848/173592005-a5b86fa3-4d6f-40e7-807b-75c5fd1b3f9d.png)  
 
 # sensor
 ## 光度感應器  
