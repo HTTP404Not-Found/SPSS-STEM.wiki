@@ -17,6 +17,8 @@
 ## Smart Home Kit for Micro:bit(KS4028)  
 ## 安裝示範  
 
+ ![Iamge](https://tenor.com/view/everyone-discord-gif-9670656)
+
 
 
 # 模組
