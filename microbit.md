@@ -16,7 +16,7 @@
 
 ## Smart Home Kit for Micro:bit(KS4028)  
 [官方文檔](https://wiki.keyestudio.com/KS4027(4028)Keyestudio_Smart_Home_Kit_for_Micro:bit)
-
+(https://github.com/HTTP404Not-Found/SPSS-STEM/tree/main/Keyestudio%20Smart%20Home%20Kit%20for%20Microbit)
 # 模組
 ## micro Servo
 [官方文檔](https://components101.com/motors/servo-motor-basics-pinout-datasheet)
